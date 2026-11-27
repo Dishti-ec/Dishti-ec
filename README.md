@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,100:263B59&height=190&section=header&text=DISHTI%20PATEL&fontSize=45&fontColor=F4F0E8&fontAlignY=38&desc=ENGINEERING%20%7C%20EXPERIMENTATION%20%7C%20EXPRESSION&descSize=12&descAlignY=62&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071526,25:102B49,55:1D5275,80:3985A8,100:9AC7D5&height=260&section=header&text=DISHTI%20PATEL&fontSize=58&fontColor=F4F7FA&fontAlignY=37&desc=ENGINEERING%20%7C%20EXPERIMENTATION%20%7C%20EXPRESSION&descSize=13&descAlignY=57&animation=fadeIn&stroke=8BC7D8&strokeWidth=0.5" width="100%" />
 
 # Hello, I'm Dishti! 
 
