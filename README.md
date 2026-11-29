@@ -1,127 +1,205 @@
 <!-- ===================================================== -->
-<!-- DISHTI PATEL | GITHUB PROFILE README                  -->
+<!-- DISHTI PATEL | GITHUB PROFILE README  ·  v2 "Midnight" -->
+<!-- Palette: 071526 · 102B49 · 1D5275 · 3985A8 · 9AC7D5    -->
 <!-- ===================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071526,25:102B49,55:1D5275,80:3985A8,100:9AC7D5&height=260&section=header&text=DISHTI%20PATEL&fontSize=58&fontColor=F4F7FA&fontAlignY=37&desc=ENGINEERING%20%7C%20EXPERIMENTATION%20%7C%20EXPRESSION&descSize=13&descAlignY=57&animation=fadeIn&stroke=8BC7D8&strokeWidth=0.5" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071526,25:102B49,55:1D5275,80:3985A8,100:9AC7D5&height=260&section=header&text=DISHTI%20PATEL&fontSize=60&fontColor=F4F7FA&fontAlignY=37&desc=ENGINEERING%20%C2%B7%20EXPERIMENTATION%20%C2%B7%20EXPRESSION&descSize=13&descAlignY=57&animation=fadeIn&stroke=8BC7D8&strokeWidth=0.5" width="100%" />
 
-# Hello, I'm Dishti! 
+<a href="https://github.com/Dishti-ec">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=900&color=9AC7D5&center=true&vCenter=true&width=720&height=40&lines=CSE+Student+%40+GSFC+University%2C+Vadodara;Technical+Lead+%C2%B7+AWS+Student+Builder+Group;President+%C2%B7+Literature+Club;Hackathon+Builder+%C2%B7+Team+Midnight+Thinkers;Code+%C2%B7+Words+%C2%B7+Curiosity" alt="Typing intro" />
+</a>
 
-### Computer Science & Engineering Student · Developer · Curious Mind
+<br/>
 
-*Building at the intersection of technology, problem-solving, and ideas.*
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-102B49?style=for-the-badge&logo=vercel&logoColor=9AC7D5&labelColor=071526)](https://dishti-patel.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-102B49?style=for-the-badge&logo=linkedin&logoColor=9AC7D5&labelColor=071526)](https://linkedin.com/in/dishti-patel)
+[![Repositories](https://img.shields.io/badge/REPOSITORIES-Explore-102B49?style=for-the-badge&logo=github&logoColor=9AC7D5&labelColor=071526)](https://github.com/Dishti-ec?tab=repositories)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-263B59?style=for-the-badge&logo=vercel&logoColor=white)](https://dishti-patel.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/dishti-patel)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dishti-ec)
+<img src="https://komarev.com/ghpvc/?username=Dishti-ec&label=PROFILE%20VIEWS&color=1D5275&style=flat-square&labelColor=071526" alt="Profile views" />
 
 </div>
 
----
+<br/>
 
-## 01 / About Me
-
-I'm a Computer Science & Engineering student at **GSFC University, Vadodara**, interested in building meaningful technology and exploring how different areas of computing come together to solve real-world problems.
-
-I enjoy moving between ideas and implementation — from developing software projects and experimenting with AI-driven solutions to exploring cloud infrastructure and documenting what I learn.
-
-- 🎓 B.Tech CSE — Semester 3 | CGPA: 8.38/10 (November 2026)
-- ☁️ Technical Lead — AWS Student Builder Group, GSFC University
-- 📚 President — Literature Club
-- 🔍 Interested in AI/ML, Cloud Computing, DevOps, and Software Engineering
-- 🧩 Enjoy hackathons, collaborative problem-solving, and research-oriented exploration.
-
-## 02 / Currently Exploring
-
-| Domain | Areas of Interest |
-|---|---|
-| Artificial Intelligence | Machine Learning, AI applications, intelligent systems |
-| Cloud & DevOps | AWS, Linux, cloud infrastructure, automation, DevSecOps |
-| Development | Software engineering, web technologies, databases |
-| Research & Ideas | Problem-solving, emerging technologies, experimentation |
-
-## 03 / Tech Stack
-
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Web & Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-**Cloud & Tools**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-## 04 / Selected Projects
-
-I like projects that begin with a question and develop into something tangible.
-
-| Project | What it explores |
-|---|---|
-| **NexTerra** | AI-driven geospatial environmental intelligence and risk exploration. |
-| **CloudForge** | A gamified cloud-learning experience inspired by hands-on AWS exploration. |
-| **Carbon Credits Ecosystem** | A digital platform concept connecting farmers and companies through carbon-credit exchange and verification. |
-| **PRAVAHA** | E-waste traceability and circular-economy workflows. |
-| **Urvara** | An exploration of technology-driven agricultural solutions. |
-| **Triology** | A collaborative creative platform and digital storytelling experience. |
-
-Explore the projects, demonstrations, and available case studies:
-
-[**→ Visit my portfolio**](https://dishti-patel.vercel.app/)
-
-[**→ Explore my repositories**](https://github.com/Dishti-ec?tab=repositories)
-
-## 05 / Achievements & Recognition
-
-- 🏆 **Smart India Hackathon 2025** — University Internal Round Winner.
-- 🎯 **IIT Roorkee E-Summit — CaseQuest** — National-level finalist, Team Midnight Thinkers.
-- 🌱 **Navrachana TetraTHON** — Top 9 overall and Top 2 in AgriTech.
-- 🥇 **IdeaXplore 2025** — First Place.
-- 🥇 **EduSpark 2026** — First Place.
-
-## 06 / Leadership & Community
-
-**AWS Student Builder Group — GSFC University**
-
-Technical Lead | Student learning, technical exploration, and community enablement.
-
-**Literature Club — GSFC University**
-
-President | Creative expression, communication, and collaborative initiatives.
-
-## 07 / Beyond the Code
-
-I enjoy exploring the space between technical and creative thinking.
-
-Books, writing, visual storytelling, design, mythology, and research are some of the things that keep me curious.
-
-I believe good engineering is not just about making things work — it is also about understanding why they should exist.
-
----
+<!-- ───────────── AT A GLANCE ───────────── -->
 
 <div align="center">
 
-### Let's build something meaningful.
+## ◈ &nbsp;THE PROFILE, AT A GLANCE&nbsp; ◈
 
-**Have an interesting idea, project, or opportunity? Let's connect.**
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <h3>🎓</h3>
+      <b>B.TECH CSE</b><br/>
+      <sub>GSFC University<br/>Semester 3</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>📈</h3>
+      <b>CGPA 8.38 / 10</b><br/>
+      <sub>As of<br/>November 2026</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>☁️</h3>
+      <b>TECHNICAL LEAD</b><br/>
+      <sub>AWS Student<br/>Builder Group</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>📚</h3>
+      <b>PRESIDENT</b><br/>
+      <sub>Literature Club<br/>GSFC University</sub>
+    </td>
+  </tr>
+</table>
 
-[![Portfolio](https://img.shields.io/badge/Explore%20My%20Work-Portfolio-263B59?style=for-the-badge)](https://dishti-patel.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/Connect%20With%20Me-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/dishti-patel)
+</div>
 
-*Code · Words · Curiosity.*
+<br/>
+
+<!-- ───────────── WHOAMI TERMINAL ───────────── -->
+
+```yaml
+# ~/dishti/whoami.yml
+name:      Dishti Patel
+role:      CSE Student · Developer · Curious Mind
+base:      GSFC University, Vadodara
+team:      Midnight Thinkers
+focus:     [AI/ML, Cloud & DevOps, Software Engineering]
+currently: building things that begin with a question
+belief:    "Good engineering is also about understanding why it should exist."
+status:    ● open to ideas, projects & collaborations
+```
+
+<br/>
+
+<!-- ───────────── TECH STACK ───────────── -->
+
+<div align="center">
+
+## ◈ &nbsp;TOOLKIT&nbsp; ◈
+
+<img src="https://skillicons.dev/icons?i=java,py,js,mysql,html,css,react,git,github,aws,linux,vscode,figma&theme=dark&perline=13" alt="Tech stack" />
+
+<sub><b>Languages</b> Java · Python · JavaScript · SQL &nbsp;|&nbsp; <b>Web</b> HTML · CSS · React &nbsp;|&nbsp; <b>Cloud & Tools</b> AWS · Linux · Git · Figma</sub>
+
+</div>
+
+<br/>
+
+<!-- ───────────── PROJECTS ───────────── -->
+
+<div align="center">
+
+## ◈ &nbsp;SELECTED PROJECTS&nbsp; ◈
+
+<sub><i>Projects that begin with a question and become something tangible.</i></sub>
+
+<br/><br/>
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <h3>🌍</h3>
+      <b>NexTerra</b><br/>
+      <sub>AI-driven geospatial environmental intelligence & risk exploration</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>⚡</h3>
+      <b>CloudForge</b><br/>
+      <sub>Gamified, hands-on AWS learning experience</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🌱</h3>
+      <b>Carbon Credits Ecosystem</b><br/>
+      <sub>Connecting farmers & companies through carbon-credit exchange and verification</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <h3>♻️</h3>
+      <b>PRAVAHA</b><br/>
+      <sub>E-waste traceability & circular-economy workflows</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>🌾</h3>
+      <b>Urvara</b><br/>
+      <sub>Technology-driven agricultural solutions</sub>
+    </td>
+    <td align="center" width="33%">
+      <h3>✨</h3>
+      <b>Triology</b><br/>
+      <sub>Collaborative creative platform & digital storytelling</sub>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+[**→ Full case studies on my portfolio**](https://dishti-patel.vercel.app/)
+
+</div>
+
+<br/>
+
+<!-- ───────────── TROPHY SHELF ───────────── -->
+
+<div align="center">
+
+## ◈ &nbsp;TROPHY SHELF&nbsp; ◈
+
+<img src="https://img.shields.io/badge/🏆_SMART_INDIA_HACKATHON_2025-University_Internal_Round_Winner-102B49?style=for-the-badge&labelColor=071526" alt="SIH 2025" />
+<br/>
+<img src="https://img.shields.io/badge/🎯_IIT_ROORKEE_E--SUMMIT-CaseQuest_National_Finalist-102B49?style=for-the-badge&labelColor=071526" alt="IIT Roorkee" />
+<br/>
+<img src="https://img.shields.io/badge/🌱_NAVRACHANA_TETRATHON-Top_9_Overall_·_Top_2_AgriTech-102B49?style=for-the-badge&labelColor=071526" alt="TetraTHON" />
+<br/>
+<img src="https://img.shields.io/badge/🥇_IDEAXPLORE_2025-First_Place-1D5275?style=for-the-badge&labelColor=071526" alt="IdeaXplore" />
+<img src="https://img.shields.io/badge/🥇_EDUSPARK_2026-First_Place-1D5275?style=for-the-badge&labelColor=071526" alt="EduSpark" />
+
+</div>
+
+<br/>
+
+<!-- ───────────── LIVE STATS ───────────── -->
+
+<div align="center">
+
+## ◈ &nbsp;ACTIVITY&nbsp; ◈
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dishti-ec&show_icons=true&hide_border=true&bg_color=071526&title_color=9AC7D5&text_color=F4F7FA&icon_color=3985A8&ring_color=3985A8&rank_icon=github" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dishti-ec&layout=compact&hide_border=true&bg_color=071526&title_color=9AC7D5&text_color=F4F7FA" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=Dishti-ec&hide_border=true&background=071526&ring=3985A8&fire=9AC7D5&currStreakNum=F4F7FA&currStreakLabel=9AC7D5&sideNums=F4F7FA&sideLabels=3985A8&dates=1D5275" alt="Streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dishti-ec&bg_color=071526&color=9AC7D5&line=3985A8&point=F4F7FA&area=true&area_color=1D5275&hide_border=true" alt="Contribution graph" width="100%" />
+
+<!-- Snake needs the workflow in .github/workflows/snake.yml; it appears after the first run -->
+<img src="https://raw.githubusercontent.com/Dishti-ec/Dishti-ec/output/github-snake-dark.svg" alt="Contribution snake" width="100%" />
+
+</div>
+
+<br/>
+
+<!-- ───────────── BEYOND THE CODE ───────────── -->
+
+<div align="center">
+
+## ◈ &nbsp;BEYOND THE CODE&nbsp; ◈
+
+`📖 Books` &nbsp; `✍️ Writing` &nbsp; `🎞️ Visual Storytelling` &nbsp; `🎨 Design` &nbsp; `🔱 Mythology` &nbsp; `🔬 Research`
+
+<br/>
+
+<i>"Building at the intersection of technology, problem-solving, and ideas."</i>
+
+<br/><br/>
+
+**Have an interesting idea, project, or opportunity? Let's build something meaningful.**
+
+[![Portfolio](https://img.shields.io/badge/EXPLORE_MY_WORK-Portfolio-263B59?style=for-the-badge)](https://dishti-patel.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/CONNECT_WITH_ME-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/dishti-patel)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:263B59,100:101827&height=100&section=footer" width="100%" />
 
