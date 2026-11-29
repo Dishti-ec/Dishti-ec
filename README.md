@@ -9,7 +9,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E1F,30:1B1F4B,65:5B4BDB,100:2EE6D6&height=280&section=header&text=DISHTI%20PATEL&fontSize=72&fontColor=F2F4FF&fontAlignY=38&desc=ENGINEERING%20%C2%B7%20EXPERIMENTATION%20%C2%B7%20EXPRESSION&descSize=16&descAlignY=60&animation=fadeIn&stroke=2EE6D6&strokeWidth=0.6" width="100%" />
 
 <a href="https://github.com/Dishti-ec">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=26&duration=3200&pause=900&color=2EE6D6&center=true&vCenter=true&width=860&height=54&lines=CSE+Student+%40+GSFC+University%2C+Vadodara;Technical+Lead+%C2%B7+AWS+Student+Builder+Group;President+%C2%B7+Literature+Club;Hackathon+Builder+%C2%B7+Team+Midnight+Thinkers;Code+%C2%B7+Words+%C2%B7+Curiosity" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=26&duration=3200&pause=900&color=2EE6D6&center=true&vCenter=true&width=860&height=54&lines=CSE+Student+%40+GSFC+University%2C+Vadodara;Technical+Lead+%C2%B7+AWS+Student+Builder+Group;President+%C2%B7+Literature+Club;Code+%C2%B7+Words+%C2%B7+Curiosity" alt="Typing intro" />
 </a>
 
 <br/>
