@@ -179,37 +179,11 @@ status:    ● open to ideas, projects & collaborations
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&letterSpacing=6px&duration=1800&pause=100000&repeat=false&color=8B7BFF&center=true&vCenter=true&width=700&height=50&lines=CONTRIBUTIONS" alt="Contributions" />
 
-<!-- Contribution calendar: real GitHub data, works with no setup, has the Less→More scale -->
-<a href="https://github.com/Dishti-ec">
-  <img src="https://ghchart.rshah.org/2EE6D6/Dishti-ec" alt="Dishti's GitHub contribution calendar" width="95%" />
-</a>
-
-<br/><br/>
-
-<!-- Streak: works with no setup -->
-<img src="https://streak-stats.demolab.com?user=Dishti-ec&hide_border=true&background=0A0E1F&ring=2EE6D6&fire=FFC8A2&currStreakNum=F2F4FF&currStreakLabel=2EE6D6&sideNums=F2F4FF&sideLabels=8B7BFF&dates=8B7BFF&stroke=1B1F4B" alt="Streak" />
-
-<br/><br/>
-
-<div align="center">
-
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Dishti-ec/Dishti-ec/output/github-snake-dark.gif"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Dishti-ec/Dishti-ec/output/github-snake.gif"
-    />
-    <img
-      alt="Oceanic Aurora Contribution Snake"
-      src="https://raw.githubusercontent.com/Dishti-ec/Dishti-ec/output/github-snake.gif"
-      width="100%"
-    />
-  </picture>
-
-</div>
+<img
+  alt="Oceanic Aurora Contribution Snake"
+  src="https://raw.githubusercontent.com/Dishti-ec/Dishti-ec/output/github-snake-dark.gif"
+  width="100%"
+/>
 
 </div>
 
