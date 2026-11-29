@@ -191,12 +191,25 @@ status:    ● open to ideas, projects & collaborations
 
 <br/><br/>
 
-<!-- Snake: appears after running .github/workflows/snake.yml once. Dark + light versions so it is visible in both themes -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dishti-ec/Dishti-ec/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dishti-ec/Dishti-ec/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Dishti-ec/Dishti-ec/output/github-snake-dark.svg" width="95%" />
-</picture>
+<div align="center">
+
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Dishti-ec/Dishti-ec/output/github-snake-dark.gif"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Dishti-ec/Dishti-ec/output/github-snake.gif"
+    />
+    <img
+      alt="Oceanic Aurora Contribution Snake"
+      src="https://raw.githubusercontent.com/Dishti-ec/Dishti-ec/output/github-snake.gif"
+      width="100%"
+    />
+  </picture>
+
+</div>
 
 </div>
 

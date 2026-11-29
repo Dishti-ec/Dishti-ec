@@ -1,4 +1,5 @@
-name: Generate Snake
+
+name: Generate Oceanic Aurora Snake
 
 on:
   schedule:
@@ -14,15 +15,20 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+
     steps:
-      - uses: Platane/snk/svg-only@v3
+      - name: Generate snake animations
+        uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=2EE6D6&color_dots=1B1F4B,3B33A8,5B4BDB,8B7BFF,C4BBFF
-            dist/github-snake.svg?color_snake=5B4BDB&color_dots=EEF0FF,C4BBFF,8B7BFF,5B4BDB,3B33A8
+            dist/github-snake-dark.svg?color_snake=%238CE8D0&color_dots=%230B2638%2C%23123C50%2C%230B6674%2C%230FA99F%2C%238CE8D0
+            dist/github-snake.svg?color_snake=%23087E8B&color_dots=%23E6F7F5%2C%23B7EEE8%2C%2372D9CF%2C%232AB8AD%2C%23087E8B
+            dist/github-snake-dark.gif?color_snake=%238CE8D0&color_dots=%230B2638%2C%23123C50%2C%230B6674%2C%230FA99F%2C%238CE8D0
+            dist/github-snake.gif?color_snake=%23087E8B&color_dots=%23E6F7F5%2C%23B7EEE8%2C%2372D9CF%2C%232AB8AD%2C%23087E8B
 
-      - uses: crazy-max/ghaction-github-pages@v3.1.0
+      - name: Deploy to output branch
+        uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output
           build_dir: dist
