@@ -1,5 +1,5 @@
 <!-- ===================================================== -->
-<!-- DISHTI PATEL | GITHUB PROFILE README  ·  v3 "Aurora"   -->
+<!-- DISHTI PATEL | GITHUB PROFILE README  ·  v3.1 "Aurora" -->
 <!-- Palette: 0A0E1F · 1B1F4B · 5B4BDB · 8B7BFF · 2EE6D6 · FFC8A2 -->
 <!-- Fonts: Space Grotesk (headings) · Fira Code (terminal)  -->
 <!-- ===================================================== -->
@@ -15,10 +15,31 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit-5B4BDB?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0A0E1F)](https://dishti-patel.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-5B4BDB?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0A0E1F)](https://linkedin.com/in/dishti-patel)
 [![Repositories](https://img.shields.io/badge/REPOSITORIES-Explore-5B4BDB?style=for-the-badge&logo=github&logoColor=white&labelColor=0A0E1F)](https://github.com/Dishti-ec?tab=repositories)
 
 <img src="https://komarev.com/ghpvc/?username=Dishti-ec&label=PROFILE%20VIEWS&color=2EE6D6&style=for-the-badge&labelColor=0A0E1F" alt="Profile views" />
+
+</div>
+
+<br/>
+
+<!-- ───────────── CONTACT ME ───────────── -->
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&letterSpacing=6px&duration=1800&pause=100000&repeat=false&color=8B7BFF&center=true&vCenter=true&width=700&height=50&lines=CONTACT+ME" alt="Contact me" />
+
+<a href="https://www.linkedin.com/in/dishti-patel"><img src="https://img.shields.io/badge/LINKEDIN-1B1F4B?style=for-the-badge&logo=linkedin&logoColor=2EE6D6" alt="LinkedIn" /></a>
+<a href="https://huggingface.co/Dishti-ec"><img src="https://img.shields.io/badge/HUGGING_FACE-1B1F4B?style=for-the-badge&logo=huggingface&logoColor=2EE6D6" alt="Hugging Face" /></a>
+<a href="mailto:dishti.271@gmail.com"><img src="https://img.shields.io/badge/MAIL-1B1F4B?style=for-the-badge&logo=gmail&logoColor=2EE6D6" alt="Mail" /></a>
+<a href="https://substack.com/@dishti17"><img src="https://img.shields.io/badge/SUBSTACK-1B1F4B?style=for-the-badge&logo=substack&logoColor=2EE6D6" alt="Substack" /></a>
+<a href="https://www.tumblr.com/dishti-ec"><img src="https://img.shields.io/badge/TUMBLR-1B1F4B?style=for-the-badge&logo=tumblr&logoColor=2EE6D6" alt="Tumblr" /></a>
+
+<sub>
+
+[linkedin.com/in/dishti-patel](https://www.linkedin.com/in/dishti-patel) &nbsp;·&nbsp; [huggingface.co/Dishti-ec](https://huggingface.co/Dishti-ec) &nbsp;·&nbsp; [dishti.271@gmail.com](mailto:dishti.271@gmail.com) &nbsp;·&nbsp; [substack.com/@dishti17](https://substack.com/@dishti17) &nbsp;·&nbsp; [tumblr.com/dishti-ec](https://www.tumblr.com/dishti-ec)
+
+</sub>
 
 </div>
 
@@ -91,64 +112,20 @@ status:    ● open to ideas, projects & collaborations
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&letterSpacing=6px&duration=1800&pause=100000&repeat=false&color=8B7BFF&center=true&vCenter=true&width=700&height=50&lines=TOOLKIT" alt="Toolkit" />
 
-<img src="https://skillicons.dev/icons?i=java,py,js,mysql,html,css,react,git,github,aws,linux,vscode,figma&theme=dark&perline=13" alt="Tech stack" />
-
-<br/><br/>
-
-**Languages** Java · Python · JavaScript · SQL  
-**Web** HTML · CSS · React  
-**Cloud & Tools** AWS · Linux · Git · Figma
-
-</div>
-
-<br/>
-
-<!-- ───────────── PROJECTS ───────────── -->
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&letterSpacing=6px&duration=1800&pause=100000&repeat=false&color=8B7BFF&center=true&vCenter=true&width=700&height=50&lines=SELECTED+PROJECTS" alt="Selected projects" />
-
-*Projects that begin with a question and become something tangible.*
-
 <table>
   <tr>
-    <td align="center" width="33%">
-      <h2>🌍</h2>
-      <h3>NexTerra</h3>
-      AI-driven geospatial environmental intelligence & risk exploration
-    </td>
-    <td align="center" width="33%">
-      <h2>⚡</h2>
-      <h3>CloudForge</h3>
-      Gamified, hands-on AWS learning experience
-    </td>
-    <td align="center" width="33%">
-      <h2>🌱</h2>
-      <h3>Carbon Credits Ecosystem</h3>
-      Connecting farmers & companies through carbon-credit exchange and verification
-    </td>
+    <td align="right" width="180"><b>LANGUAGES</b></td>
+    <td align="left"><img src="https://skillicons.dev/icons?i=java,py,js,mysql&theme=dark&perline=4" alt="Java, Python, JavaScript, SQL" /></td>
   </tr>
   <tr>
-    <td align="center" width="33%">
-      <h2>♻️</h2>
-      <h3>PRAVAHA</h3>
-      E-waste traceability & circular-economy workflows
-    </td>
-    <td align="center" width="33%">
-      <h2>🌾</h2>
-      <h3>Urvara</h3>
-      Technology-driven agricultural solutions
-    </td>
-    <td align="center" width="33%">
-      <h2>✨</h2>
-      <h3>Triology</h3>
-      Collaborative creative platform & digital storytelling
-    </td>
+    <td align="right" width="180"><b>WEB</b></td>
+    <td align="left"><img src="https://skillicons.dev/icons?i=html,css,react&theme=dark&perline=3" alt="HTML, CSS, React" /></td>
+  </tr>
+  <tr>
+    <td align="right" width="180"><b>CLOUD & TOOLS</b></td>
+    <td align="left"><img src="https://skillicons.dev/icons?i=aws,linux,git,github,vscode,figma&theme=dark&perline=6" alt="AWS, Linux, Git, GitHub, VS Code, Figma" /></td>
   </tr>
 </table>
-
-[**→ Full case studies on my portfolio**](https://dishti-patel.vercel.app/)
 
 </div>
 
@@ -206,7 +183,8 @@ status:    ● open to ideas, projects & collaborations
 ### Have an idea, project, or opportunity? Let's build something meaningful.
 
 [![Portfolio](https://img.shields.io/badge/EXPLORE_MY_WORK-Portfolio-5B4BDB?style=for-the-badge&labelColor=0A0E1F)](https://dishti-patel.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/CONNECT_WITH_ME-LinkedIn-2EE6D6?style=for-the-badge&logo=linkedin&logoColor=0A0E1F&labelColor=0A0E1F)](https://linkedin.com/in/dishti-patel)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-2EE6D6?style=for-the-badge&logo=linkedin&logoColor=0A0E1F&labelColor=0A0E1F)](https://www.linkedin.com/in/dishti-patel)
+[![Mail](https://img.shields.io/badge/MAIL-Say_Hello-2EE6D6?style=for-the-badge&logo=gmail&logoColor=0A0E1F&labelColor=0A0E1F)](mailto:dishti.271@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0E1F,50:5B4BDB,100:2EE6D6&height=120&section=footer" width="100%" />
 
